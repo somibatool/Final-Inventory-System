@@ -1,0 +1,115 @@
+{
+  "C:/Users/sibta/Desktop/culinary-cart/app/app.css": {
+    "file": "assets/app-Cs9mLtrU.css",
+    "src": "C:/Users/sibta/Desktop/culinary-cart/app/app.css"
+  },
+  "C:/Users/sibta/Desktop/culinary-cart/app/root.css": {
+    "file": "assets/root-DVxvXajA.css",
+    "src": "C:/Users/sibta/Desktop/culinary-cart/app/root.css"
+  },
+  "_InventoryContext-ahIUCV2H.js": {
+    "file": "assets/InventoryContext-ahIUCV2H.js",
+    "name": "InventoryContext",
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js"
+    ]
+  },
+  "_components-DM1K_l5a.js": {
+    "file": "assets/components-DM1K_l5a.js",
+    "name": "components",
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_index-DOH-hX1Z.js"
+    ]
+  },
+  "_index-DOH-hX1Z.js": {
+    "file": "assets/index-DOH-hX1Z.js",
+    "name": "index",
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js"
+    ]
+  },
+  "_index-DQMor8y5.js": {
+    "file": "assets/index-DQMor8y5.js",
+    "name": "index",
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_index-DOH-hX1Z.js",
+      "_InventoryContext-ahIUCV2H.js"
+    ]
+  },
+  "_jsx-runtime-CYKJTTOj.js": {
+    "file": "assets/jsx-runtime-CYKJTTOj.js",
+    "name": "jsx-runtime"
+  },
+  "_triangle-alert-xfWHkIWJ.js": {
+    "file": "assets/triangle-alert-xfWHkIWJ.js",
+    "name": "triangle-alert",
+    "imports": [
+      "_InventoryContext-ahIUCV2H.js"
+    ]
+  },
+  "app/root.tsx?__remix-build-client-route": {
+    "file": "assets/root-BelODdJq.js",
+    "name": "root",
+    "src": "app/root.tsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_index-DOH-hX1Z.js",
+      "_index-DQMor8y5.js",
+      "_InventoryContext-ahIUCV2H.js",
+      "_components-DM1K_l5a.js"
+    ],
+    "assets": [
+      "assets/root-DVxvXajA.css",
+      "assets/app-Cs9mLtrU.css"
+    ]
+  },
+  "app/routes/$.tsx?__remix-build-client-route": {
+    "file": "assets/_-6_8wNmVc.js",
+    "name": "_",
+    "src": "app/routes/$.tsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_components-DM1K_l5a.js",
+      "_index-DOH-hX1Z.js"
+    ]
+  },
+  "app/routes/_index.tsx?__remix-build-client-route": {
+    "file": "assets/_index-DccmrJqE.js",
+    "name": "_index",
+    "src": "app/routes/_index.tsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_index-DQMor8y5.js",
+      "_InventoryContext-ahIUCV2H.js",
+      "_triangle-alert-xfWHkIWJ.js",
+      "_index-DOH-hX1Z.js"
+    ]
+  },
+  "app/routes/reports.tsx?__remix-build-client-route": {
+    "file": "assets/reports-cl_60q2K.js",
+    "name": "reports",
+    "src": "app/routes/reports.tsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_InventoryContext-ahIUCV2H.js",
+      "_triangle-alert-xfWHkIWJ.js"
+    ]
+  },
+  "node_modules/@remix-run/dev/dist/config/defaults/entry.client.tsx": {
+    "file": "assets/entry.client-BkQK0SCv.js",
+    "name": "entry.client",
+    "src": "node_modules/@remix-run/dev/dist/config/defaults/entry.client.tsx",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-CYKJTTOj.js",
+      "_index-DOH-hX1Z.js",
+      "_components-DM1K_l5a.js"
+    ]
+  }
+}
